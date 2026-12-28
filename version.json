@@ -1,7 +1,7 @@
 {
- "code": 15,
- "name": "1.0.15",
- "size": 20753890,
- "sha256": "2beef2000ef575137d47d8beba0722eacf7a609296b7e94219c7f5cb16fdbed8",
- "notes": "A cleaner Quick settings page with icons and no repeated buttons"
+ "code": 16,
+ "name": "1.0.16",
+ "size": 20753894,
+ "sha256": "02f1343c77f6270c541d3bb9781d10633d372d00483be3ad650d8030dd285062",
+ "notes": "Icons in Widgets and Settings, and Check for updates in Quick settings"
 }
