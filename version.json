@@ -1,7 +1,7 @@
 {
- "code": 14,
- "name": "1.0.14",
- "size": 20753894,
- "sha256": "18fba76f5618a698206e932be71f6fb9ae89d5050a84edc3d49b0ede84aee80f",
- "notes": "Check for updates in Settings > About"
+ "code": 15,
+ "name": "1.0.15",
+ "size": 20753890,
+ "sha256": "2beef2000ef575137d47d8beba0722eacf7a609296b7e94219c7f5cb16fdbed8",
+ "notes": "A cleaner Quick settings page with icons and no repeated buttons"
 }
