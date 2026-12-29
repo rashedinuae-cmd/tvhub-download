@@ -1,7 +1,7 @@
 {
- "code": 19,
- "name": "1.0.19",
- "size": 20950194,
- "sha256": "1d503bfee3a0cf8ed7a5f8211728ee86f94315ed58cac6163b664df4d2aad287",
- "notes": "Sharp letters for the day of the week, one press back to the app you just left, a reminder for every match of your team, and a new look for three Settings pages"
+ "code": 20,
+ "name": "1.0.20",
+ "size": 21007966,
+ "sha256": "0fb396b6ea8cdabdce5324045766793f2c62de5594d694c64cb6b2ceb5226fd0",
+ "notes": "A nicer Arabic font for the prayer card and the dhikr, and no more arrow on the last app"
 }
