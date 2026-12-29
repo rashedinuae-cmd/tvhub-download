@@ -1,7 +1,7 @@
 {
- "code": 18,
- "name": "1.0.18",
- "size": 20922610,
- "sha256": "b93f04d85e7c5edc4549ec4571e10ca6e07aa73d73795688689b992c22df4f14",
- "notes": "The days left to Ramadan and the day of the week in Thuluth on the prayer card, with its own size and colours"
+ "code": 19,
+ "name": "1.0.19",
+ "size": 20950194,
+ "sha256": "1d503bfee3a0cf8ed7a5f8211728ee86f94315ed58cac6163b664df4d2aad287",
+ "notes": "Sharp letters for the day of the week, one press back to the app you just left, a reminder for every match of your team, and a new look for three Settings pages"
 }
