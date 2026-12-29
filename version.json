@@ -1,7 +1,7 @@
 {
- "code": 16,
- "name": "1.0.16",
- "size": 20753894,
- "sha256": "02f1343c77f6270c541d3bb9781d10633d372d00483be3ad650d8030dd285062",
- "notes": "Icons in Widgets and Settings, and Check for updates in Quick settings"
+ "code": 17,
+ "name": "1.0.17",
+ "size": 20786662,
+ "sha256": "8a9bdecb5a19d8419cce20cf3f2b96b83fd4de6d7492c7900aae7f1b7c61d909",
+ "notes": "Full league tables, leagues before tournaments, a star next to your teams, world cities with the clock in the middle, and What's new"
 }

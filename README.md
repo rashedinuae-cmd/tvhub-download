@@ -2,7 +2,7 @@
 
 A home screen app for Android TV and Google TV boxes with Android 9 or newer.
 
-**Newest version:** 1.0.16
+**Newest version:** 1.0.17
 
 **Download:** https://github.com/rashedinuae-cmd/tvhub-download/raw/main/RashedTVHub.apk
 
